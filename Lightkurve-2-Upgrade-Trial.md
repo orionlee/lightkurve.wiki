@@ -17,6 +17,7 @@ Overall:
 ```
 Search: [.]get_header\(\)\[([^\]]+)\]
 Replace: .meta[$1.lower()]
+(In visual studio code: .meta[\L$1])
 ```
 
 - `LightCurve` object's `time`, `flux`, `flux_err`, `quality`, etc. become `astropy` objects tied with units, rather than plain numbers.
