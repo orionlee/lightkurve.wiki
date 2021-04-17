@@ -16,8 +16,7 @@ Overall:
 - `LightCurveFile.get_header()` calls replaced by `LightCurve.meta`. Can be semi-automated with the following regexp search-replace:
 ```
 Search: [.]get_header\(\)\[([^\]]+)\]
-Replace: .meta[$1.lower()]
-(In visual studio code: .meta[\L$1])
+Replace: .meta[$1]
 ```
 
 - `LightCurve` object's `time`, `flux`, `flux_err`, `quality`, etc. become `astropy` objects tied with units, rather than plain numbers.
